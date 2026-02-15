@@ -15,9 +15,4 @@ Scraperul preia:
 - BeautifulSoup4
 - pandas
 
-##  Cum se rulează
-
-1. Instalează dependențele:
-   ```bash
-   pip install -r requirements.txt
 
